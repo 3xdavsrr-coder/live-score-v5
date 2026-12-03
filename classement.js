@@ -31,4 +31,4 @@ function afficher() {
   document.getElementById("leader").textContent = "Leader : " + lignes[0].nom;
 }
 afficher();
-/*CAMARA ABOUBARCAR */
+/* - CAMARA ABOUBARCAR */
