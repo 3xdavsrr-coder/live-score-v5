@@ -1,5 +1,5 @@
 <?php
-// Configuration lue dans les variables d'environnement (avec des valeurs par defaut).
+// Configuration lue dans les variables d'environnement (avec des valeurs par defaut)
 // Docker : -e ADMIN_TOKEN=... ; GitHub Actions : env: / secrets.
 function config(string $cle, string $defaut = ''): string
 {
